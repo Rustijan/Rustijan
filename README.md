@@ -39,7 +39,7 @@ I build web applications with Spring Boot and Django, and I care about the parts
 
 ## Projects
 
-### 📅 [Personal Calendar](https://github.com/Rustijan/personalCalendar) · [Live demo](https://personal-calendar-rustijan.onrender.com)
+### [Personal Calendar](https://github.com/Rustijan/personalCalendar) · [Live demo](https://personal-calendar-rustijan.onrender.com)
 
 A habit tracker and news reader that ranks articles for each user and explains why every story is where it is. It has 25 REST endpoints and 273 automated tests.
 
@@ -47,13 +47,13 @@ A habit tracker and news reader that ranks articles for each user and explains w
 
 <sub>The demo runs on a free server, so the first load can take a minute.</sub>
 
-### 🍔 [FreshRoute](https://github.com/Rustijan/food-delivery-ordering-system) · [Live demo](https://rustijan.pythonanywhere.com)
+### [FreshRoute](https://github.com/Rustijan/food-delivery-ordering-system) · [Live demo](https://rustijan.pythonanywhere.com)
 
 A food delivery platform for customers, restaurants and couriers, built in a team of three. I worked on the full order flow, the restaurant dashboard and role-based access.
 
 `Python` `Django 6` `PostgreSQL` `htmx` `Tailwind CSS`
 
-### 🎟️ [EventHub](https://github.com/Rustijan/Event_Dashboard)
+### [EventHub](https://github.com/Rustijan/Event_Dashboard)
 
 A course project for publishing events and registering for sessions. Row locking prevents overbooking when several people register at the same time.
 
@@ -61,6 +61,6 @@ A course project for publishing events and registering for sessions. Row locking
 
 ## More about me
 
-- 💼 IT intern at DAR Muhendeslik Mushavirlik in Dushanbe, summer 2025
-- 🎓 Completed Harvard's CS50: Introduction to Computer Science
-- 🌍 I speak Russian and Tajik (native) and English (IELTS 7.0)
+- IT intern at DAR Muhendeslik Mushavirlik in Dushanbe, summer 2025
+- Completed Harvard's CS50: Introduction to Computer Science
+- I speak Russian and Tajik (native) and English (IELTS 7.0)
